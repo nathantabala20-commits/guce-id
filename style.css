@@ -1,0 +1,136 @@
+/* Configuration générale */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    margin: 0;
+}
+.card-container {
+    background-color: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 25px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+.header-container {
+    display: flex;         /* Aligne les éléments sur une ligne */
+    align-items: center;   /* Centre verticalement le logo, la barre et le texte */
+    gap: 15px;             /* Crée un espace uniforme entre les éléments */
+    padding: 10px;
+}
+
+.logo-guichet {
+    width: 150px;           /* Ajustez la taille selon vos besoins */
+    height: 100px;
+    border-radius: 50%;    /* Assure que le logo reste bien rond */
+    object-fit: cover;
+    margin-right: -50px; /* Le logo va "mordre" sur l'espace de droite */
+}
+.BARES-guichet {
+    width: 100px;           /* Ajustez la taille selon vos besoins */
+    height: 100px;
+    border-radius: 50%;    /* Assure que le logo reste bien rond */
+    object-fit: cover;
+    margin-right: -10px; /* Le logo va "mordre" sur l'espace de droite */
+}
+
+.separator-bar {
+    width: 15px;            /* Épaisseur de la barre */
+    height: 60px;          /* Hauteur de la barre */
+    /* On utilise un dégradé pour reproduire les 3 couleurs de 3BARES.jpg */
+    background: linear-gradient(to bottom, 
+        #007FFF 33%,       /* Bleu */
+        #FFFF00 33% 66%,   /* Jaune */
+        #FF0000 66%);      /* Rouge */
+        margin-left: -15px; /* Tire la barre vers le logo */
+}
+
+.header-text {
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    color: #444;           /* Gris foncé comme sur l'original */
+    line-height: 1.2;      /* Resserre l'espace entre les deux lignes de texte */
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.header-text p {
+    margin: 0;             /* Supprime les marges par défaut des paragraphes */
+}
+
+/* En-tête */
+.document-header {
+    margin-bottom: 40px;
+    border-left: 2px solid #d14d4d; /* Petite barre décorative */
+    padding-left: 10px;
+}
+
+
+.brand {
+    font-size: 0.85rem;
+    color: #444;
+    line-height: 1.2;
+}
+
+.main-title {
+    text-align: center;
+    color: #888;
+    font-size: 1.6rem;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+}
+
+/* Blocs d'information */
+.info-box {
+    margin-bottom: 15px;
+}
+
+.info-label {
+    color: #72a1c0; /* Le bleu ciel de l'image */
+    font-weight: bold;
+    font-size: 0.9rem;
+    padding: 10px 15px;
+    background-color: #fcfdfe;
+}
+
+.info-value {
+    background-color: #ededed; /* Le gris de l'image */
+    padding: 15px;
+    color: #555;
+    font-size: 1rem;
+    border-top: 1px solid #eee;
+}
+
+/* Pied de page */
+.document-footer {
+    margin-top: 50px;
+    text-align: center;
+    font-size: 0.75rem;
+    color: #aaa;
+    text-transform: lowercase;
+}
+/* Zone Image */
+.image-display {
+    padding: 20px;
+    text-align: center;
+    background-color: #f8f9fa;
+}
+
+.cert-img {
+    width: 100%; /* S'adapte à la largeur du conteneur */
+    max-width: 700px; /* Mais ne devient pas trop immense sur PC */
+    height: auto;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Footer */
+.footer {
+    padding: 20px;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #95a5a6;
+    background: #fff;
+}
